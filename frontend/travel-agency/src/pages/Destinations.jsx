@@ -85,7 +85,7 @@ export default function Destinations() {
 
           <p className="mx-auto mt-5 max-w-2xl animate-fade-up text-base leading-8 text-white/80 sm:text-lg">
             Discover beautiful places, explore exciting journeys
-            and create unforgettable memories with HariSakthi.
+            and create unforgettable memories with HariShakthi.
           </p>
         </div>
       </section>

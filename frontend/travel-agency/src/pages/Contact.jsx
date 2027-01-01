@@ -343,7 +343,7 @@ function Contact() {
               </button>
 
               <p className="text-center text-xs text-gray-400">
-                Thank you for choosing HariSakthi!
+                Thank you for choosing HariShakthi!
               </p>
             </form>
           </div>

@@ -69,7 +69,7 @@ export default function AdminLayout() {
 
             <div>
               <h1 className="text-xl font-bold tracking-wide">
-                HariSakthi
+                HariShakthi
               </h1>
               <p className="text-xs text-green-300">
                 Admin Panel
@@ -171,7 +171,7 @@ export default function AdminLayout() {
                 {currentPage}
               </h2>
               <p className="hidden text-xs text-gray-500 sm:block">
-                Welcome to HariSakthi Admin Dashboard
+                Welcome to HariShakthi Admin Dashboard
               </p>
             </div>
           </div>
@@ -179,7 +179,7 @@ export default function AdminLayout() {
           <div className="flex items-center gap-3">
             <div className="hidden text-right sm:block">
               <p className="text-sm font-semibold text-green-950">
-                HariSakthi
+                HariShakthi
               </p>
               <p className="text-xs text-gray-500">
                 Administrator

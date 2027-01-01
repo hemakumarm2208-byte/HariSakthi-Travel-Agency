@@ -69,7 +69,7 @@ function Profile() {
             <div className="relative flex h-full items-center justify-center gap-2 text-white/90">
               <Plane size={22} />
               <span className="text-sm font-semibold tracking-widest">
-                HARISAKTHI TRAVELS
+                HariShakthi TRAVELS
               </span>
             </div>
           </div>
@@ -88,7 +88,7 @@ function Profile() {
             </h2>
 
             <p className="mt-2 text-sm text-gray-500">
-              Welcome to HariSakthi!
+              Welcome to HariShakthi!
             </p>
 
             <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-green-50 px-4 py-2 text-xs font-semibold text-green-800">
@@ -178,7 +178,7 @@ function Profile() {
         <p className="mt-7 text-center text-sm text-gray-500">
           Thank you for choosing{' '}
           <span className="font-semibold text-green-800">
-            HariSakthi
+            HariShakthi
           </span>
           . Happy Travels!
         </p>

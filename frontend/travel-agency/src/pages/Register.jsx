@@ -101,7 +101,7 @@ export default function Register() {
             </div>
 
             <span className="text-2xl font-extrabold text-white">
-              HariSakthi
+              HariShakthi
             </span>
           </div>
 
@@ -157,7 +157,7 @@ export default function Register() {
               </div>
 
               <span className="text-2xl font-extrabold text-green-950">
-                HariSakthi
+                HariShakthi
               </span>
             </Link>
 
@@ -172,7 +172,7 @@ export default function Register() {
               </h1>
 
               <p className="mt-3 leading-7 text-gray-500">
-                Join HariSakthi and begin your next travel adventure.
+                Join HariShakthi and begin your next travel adventure.
               </p>
             </div>
 

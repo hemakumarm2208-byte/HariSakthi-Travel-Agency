@@ -90,7 +90,7 @@ export default function Login() {
             </div>
 
             <span className="text-2xl font-extrabold text-white">
-              HariSakthi
+              HariShakthi
             </span>
           </div>
 
@@ -109,7 +109,7 @@ export default function Login() {
 
             <p className="mt-5 max-w-md leading-8 text-white/80">
               Discover amazing destinations, explore exciting packages
-              and create unforgettable memories with HariSakthi.
+              and create unforgettable memories with HariShakthi.
             </p>
 
             <div className="mt-8 flex items-center gap-3 text-sm font-medium text-white/90">
@@ -134,7 +134,7 @@ export default function Login() {
               </div>
 
               <span className="text-2xl font-extrabold text-green-950">
-                HariSakthi
+                HariShakthi
               </span>
             </Link>
 

@@ -60,7 +60,7 @@ export default function NotFound() {
         {/* Brand */}
         <div className="mt-12 flex items-center justify-center gap-2 text-sm font-semibold text-green-800">
           <Plane size={17} />
-          HariSakthi Travels
+          HariShakthi Travels
         </div>
 
       </div>

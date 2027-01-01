@@ -94,18 +94,18 @@ function AdminMessages() {
 
   // Open Gmail Compose with customer details
   const getReplyLink = (msg) => {
-    const subject = `Re: ${msg.subject || 'Your enquiry to HariSakthi'}`
+    const subject = `Re: ${msg.subject || 'Your enquiry to HariShakthi'}`
 
     const body = `Hi ${msg.name || 'Customer'},
 
-Thank you for contacting HariSakthi.
+Thank you for contacting HariShakthi.
 
 Regarding your message,
 
 [Write your reply here]
 
 Best Regards,
-HariSakthi Travel Agency
+HariShakthi Travel Agency
 harishakthitra@gmail.com`
 
     const params = new URLSearchParams({

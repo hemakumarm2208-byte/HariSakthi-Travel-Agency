@@ -42,7 +42,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      text: 'Vanakkam! 👋 Welcome to HariSakthi!\n\nI am your AI travel assistant. I can help you explore destinations, tour packages, vehicles and booking steps.\n\nHow can I help you today?',
+      text: 'Vanakkam! 👋 Welcome to HariShakthi!\n\nI am your AI travel assistant. I can help you explore destinations, tour packages, vehicles and booking steps.\n\nHow can I help you today?',
     },
   ])
 
@@ -151,7 +151,7 @@ export default function Chatbot() {
 
                 <div>
                   <h3 className="text-base font-bold">
-                    HariSakthi Assistant
+                    HariShakthi Assistant
                   </h3>
 
                   <div className="mt-1 flex items-center gap-1.5">
@@ -187,7 +187,7 @@ export default function Chatbot() {
 
             <div className="text-center">
               <span className="rounded-full bg-green-50 px-3 py-1 text-[10px] font-medium text-green-700">
-                Welcome to HariSakthi
+                Welcome to HariShakthi
               </span>
             </div>
 
@@ -317,7 +317,7 @@ export default function Chatbot() {
 
             <p className="mt-2 flex items-center justify-center gap-1 text-[10px] text-gray-400">
               <Headphones size={11} />
-              HariSakthi Customer Support · English · Tamil · Tanglish
+              HariShakthi Customer Support · English · Tamil · Tanglish
             </p>
 
           </form>

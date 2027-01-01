@@ -89,7 +89,7 @@ router.post('/chat', chatLimiter, async (req, res) => {
     }))
 
     const publicWebsiteData = {
-      agencyName: 'HariSakthi',
+      agencyName: 'HariShakthi',
       contactEmail: 'harishakthitra@gmail.com',
       contactPhone: '+91 95666 86667',
       whatsapp: '+91 80720 60178',
@@ -98,7 +98,7 @@ router.post('/chat', chatLimiter, async (req, res) => {
     }
 
     const systemInstruction = `
-You are the customer support assistant for HariSakthi travel agency.
+You are the customer support assistant for HariShakthi travel agency.
 
 PURPOSE:
 - Explain website features.

@@ -53,7 +53,7 @@ export default function About() {
         <div className="relative z-10 mx-auto max-w-4xl">
           <div className="mb-6 inline-flex animate-fade-up items-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2 text-sm font-medium text-green-100 backdrop-blur-md">
             <Sparkles size={16} />
-            Welcome to HariSakthi
+            Welcome to HariShakthi
           </div>
 
           <h1 className="animate-fade-up text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl">
@@ -120,7 +120,7 @@ export default function About() {
           </h2>
 
           <p className="mt-6 text-base leading-8 text-gray-600">
-            HariSakthi is a travel agency dedicated to making your trips
+            HariShakthi is a travel agency dedicated to making your trips
             simple, comfortable and memorable. We help travelers discover
             beautiful destinations through carefully planned travel packages.
           </p>

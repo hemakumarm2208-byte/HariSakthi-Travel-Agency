@@ -85,7 +85,7 @@ function Dashboard() {
           <h1 className="text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
             Welcome to
             <span className="block text-green-300">
-              HariSakthi Admin!
+              HariShakthi Admin!
             </span>
           </h1>
 
@@ -197,7 +197,7 @@ function Dashboard() {
         </div>
 
         <span className="text-sm font-semibold text-green-800">
-          HariSakthi Admin Panel
+          HariShakthi Admin Panel
         </span>
       </section>
 

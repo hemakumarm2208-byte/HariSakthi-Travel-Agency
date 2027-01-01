@@ -52,7 +52,7 @@ export default function Footer() {
             <p className="mt-5 max-w-xs text-sm leading-7 text-green-100/70">
               Discover the world, your way. Explore beautiful destinations,
               enjoy comfortable journeys and create unforgettable memories
-              with HariSakthi.
+              with HariShakthi.
             </p>
 
             {/* WhatsApp */}
@@ -174,7 +174,7 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col items-center justify-between gap-4 pt-6 text-center sm:flex-row sm:text-left">
           <p className="text-xs text-green-100/60">
-            © 2026 HariSakthi. All rights reserved.
+            © 2026 HariShakthi. All rights reserved.
           </p>
 
           <p className="flex items-center gap-2 text-xs text-green-100/60">

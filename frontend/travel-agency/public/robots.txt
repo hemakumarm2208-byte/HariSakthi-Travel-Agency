@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://harisakthitravel-agency.vercel.app/sitemap.xml
+Sitemap: https://harishakthitravel-agency.vercel.app/sitemap.xml
