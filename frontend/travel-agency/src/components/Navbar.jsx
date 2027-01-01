@@ -74,7 +74,7 @@ export default function Navbar() {
 
           <div>
             <h1 className="text-lg font-extrabold tracking-tight text-green-950 sm:text-2xl">
-              Hari<span className="text-green-600">Sakthi</span>
+              Hari<span className="text-green-600">Shakthi</span>
             </h1>
            <p className="mt-1 text-[10px] font-bold leading-tight tracking-wide text-green-700 sm:text-[11px]">
   Tours and Travels and Car Rental Services
